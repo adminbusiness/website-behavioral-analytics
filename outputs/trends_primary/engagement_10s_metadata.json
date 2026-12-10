@@ -1,0 +1,98 @@
+{
+  "target": "engagement_10s",
+  "primary_specification": "legacy_M2",
+  "specifications": {
+    "M0": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "timed_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "first_marker",
+        "all_timing_missing"
+      ],
+      "external": [],
+      "transform": "log1p",
+      "missing": "zero",
+      "enforce_nonnegative": false,
+      "target": "engagement_10s"
+    },
+    "M2": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "timed_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "first_marker",
+        "all_timing_missing"
+      ],
+      "external": [
+        "google_merch_interest_lag1"
+      ],
+      "transform": "log1p",
+      "missing": "zero",
+      "enforce_nonnegative": false,
+      "target": "engagement_10s"
+    }
+  },
+  "hyperparameters": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 600,
+    "tol": 1e-06
+  },
+  "trend_feature": "google_merch_interest_lag1",
+  "trend_range": [
+    "2020-11-01",
+    "2021-01-31"
+  ],
+  "full_eligible_n": 354655,
+  "matched_n": 354655,
+  "excluded_n": 0,
+  "excluded_dates": {},
+  "populations": {
+    "train": {
+      "n": 105759,
+      "positives": 45536
+    },
+    "validation": {
+      "n": 133348,
+      "positives": 48404
+    },
+    "refit": {
+      "n": 239124,
+      "positives": 93955
+    },
+    "out_of_time": {
+      "n": 115528,
+      "positives": 37832
+    }
+  },
+  "note": "Retrospective normalized Trends values do not establish point-in-time availability."
+}

@@ -1,0 +1,13 @@
+target,model,period,population,rule,coverage,n,positives,expected_positives,precision,gains
+retention,boosting,out_of_time,all,model,0.05,71583,9097,1379,0.3852870095,0.1515884357
+retention,boosting,out_of_time,all,model,0.1,71583,9097,2433,0.3398851683,0.267450808
+retention,boosting,out_of_time,all,model,0.2,71583,9097,4176.352632,0.2917139985,0.4590911984
+retention,boosting,out_of_time,all,model,0.5,71583,9097,7081.464286,0.1978532413,0.778439517
+retention,boosting,out_of_time,all,random,0.05,71583,9097,454.85,0.127083246,0.05
+retention,boosting,out_of_time,all,random,0.1,71583,9097,909.7,0.127083246,0.1
+retention,boosting,out_of_time,all,random,0.2,71583,9097,1819.4,0.127083246,0.2
+retention,boosting,out_of_time,all,random,0.5,71583,9097,4548.5,0.127083246,0.5
+retention,boosting,out_of_time,all,more page views,0.05,71583,9097,1271.412658,0.3552275424,0.139761752
+retention,boosting,out_of_time,all,more page views,0.1,71583,9097,2257.85916,0.3154183479,0.2481982148
+retention,boosting,out_of_time,all,more page views,0.2,71583,9097,3711.429561,0.2592395933,0.4079839025
+retention,boosting,out_of_time,all,more page views,0.5,71583,9097,6210.529215,0.1735196685,0.6827008041

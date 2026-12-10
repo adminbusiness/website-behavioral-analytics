@@ -1,0 +1,5 @@
+target,period,n,eligible,common_lag_eligible
+product,train,25391,25391,20362
+product,validation,27960,27960,27960
+product,refit,53357,53357,48328
+product,out_of_time,22527,22527,22527

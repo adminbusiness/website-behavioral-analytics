@@ -1,0 +1,13 @@
+target,model_id,split,rule,coverage,n,positives,expected_positives,gains,precision
+retention,retention:pre_january:logistic:behavioral,january_holdout,Logistic Regression,0.05,71583,9097,1273,0.139936242717,0.355671039213
+retention,retention:pre_january:logistic:behavioral,january_holdout,Logistic Regression,0.1,71583,9097,2273.3,0.249895569968,0.317575401981
+retention,retention:pre_january:logistic:behavioral,january_holdout,Logistic Regression,0.2,71583,9097,3909,0.429702099593,0.273039688194
+retention,retention:pre_january:logistic:behavioral,january_holdout,Logistic Regression,0.5,71583,9097,6917,0.760360558426,0.193258175824
+retention,retention:pre_january:logistic:behavioral,january_holdout,Random selection,0.05,71583,9097,454.85,0.05,0.127083246022
+retention,retention:pre_january:logistic:behavioral,january_holdout,Random selection,0.1,71583,9097,909.7,0.1,0.127083246022
+retention,retention:pre_january:logistic:behavioral,january_holdout,Random selection,0.2,71583,9097,1819.4,0.2,0.127083246022
+retention,retention:pre_january:logistic:behavioral,january_holdout,Random selection,0.5,71583,9097,4548.5,0.5,0.127083246022
+retention,retention:pre_january:logistic:behavioral,january_holdout,More page views,0.05,71583,9097,1271.41265823,0.139761752031,0.355227542357
+retention,retention:pre_january:logistic:behavioral,january_holdout,More page views,0.1,71583,9097,2257.85916007,0.248198214804,0.315418347942
+retention,retention:pre_january:logistic:behavioral,january_holdout,More page views,0.2,71583,9097,3711.42956085,0.407983902479,0.259239593259
+retention,retention:pre_january:logistic:behavioral,january_holdout,More page views,0.5,71583,9097,6210.52921521,0.682700804135,0.173519668503

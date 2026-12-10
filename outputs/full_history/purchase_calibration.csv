@@ -1,0 +1,11 @@
+target,model_id,bin,n,positives,predicted,observed
+purchase,purchase:full_history:logistic:legacy_M2,0,35468,210,0.00550076714885,0.00592083004398
+purchase,purchase:full_history:logistic:legacy_M2,1,35463,217,0.00621411563614,0.00611905366156
+purchase,purchase:full_history:logistic:legacy_M2,2,35662,229,0.00653173738968,0.00642140093096
+purchase,purchase:full_history:logistic:legacy_M2,3,35449,233,0.0067662299754,0.00657282292871
+purchase,purchase:full_history:logistic:legacy_M2,4,35401,240,0.00699525636202,0.00677946950651
+purchase,purchase:full_history:logistic:legacy_M2,5,35374,281,0.00731254713869,0.00794368745406
+purchase,purchase:full_history:logistic:legacy_M2,6,35554,261,0.00789942085066,0.00734094616639
+purchase,purchase:full_history:logistic:legacy_M2,7,35380,653,0.0191405059619,0.0184567552289
+purchase,purchase:full_history:logistic:legacy_M2,8,35487,1092,0.0300959326582,0.0307718319385
+purchase,purchase:full_history:logistic:legacy_M2,9,35416,1400,0.0394044613824,0.0395301558618

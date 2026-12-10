@@ -1,0 +1,2 @@
+sessions,cookies,no_start,multiple_starts,with_first_visit,repeated_first_visit,missing_number,conflicting_numbers,incomplete_numbers,multi_date,conflicting_first_touch,overlap_prior_session,simultaneous_starts,next_number_decreases,next_number_same,next_number_skips,transitions_to_numbered_session,one_event,events_p50_p90_p99,span_seconds_p50_p90_p99
+360129,270154,5272,105,257400,62,0,0,0,845,0,350,0,524,166,941,89975,565,"[5, 22, 125]","[13.984705, 610.894238, 2456.624739]"

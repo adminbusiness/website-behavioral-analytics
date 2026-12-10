@@ -1,0 +1,10 @@
+target,model,split,group,removed,n,full_log_loss,reduced_log_loss,delta_log_loss,ci_low,ci_high
+purchase,M2,december_validation,User history,"[""first_marker"", ""prior_number""]",133348,0.0765250565354,0.079841088023,0.00331603148754,0.00292054892886,0.00371151404623
+purchase,M2,december_validation,Behavioral event counts,"[""products"", ""promos"", ""scrolls"", ""searches"", ""views""]",133348,0.0765250565354,0.0768324297834,0.000307373247943,0.000150534834918,0.000464211660968
+purchase,M2,december_validation,Duration or timing,"[""timed_seconds""]",133348,0.0765250565354,0.0765301372446,5.08070917074e-06,-1.9168481601e-05,2.93298999425e-05
+purchase,M2,december_validation,Device,"[""device""]",133348,0.0765250565354,0.0765196334492,-5.42308626722e-06,-3.19224527715e-05,2.1076280237e-05
+purchase,M2,december_validation,Geography,"[""continent""]",133348,0.0765250565354,0.076485113234,-3.99433014276e-05,-7.81029970752e-05,-1.78360578008e-06
+purchase,M2,december_validation,Acquisition,"[""medium""]",133348,0.0765250565354,0.0764923890392,-3.26674962803e-05,-7.84423558413e-05,1.31073632808e-05
+purchase,M2,december_validation,Temporal context,"[""hour_block"", ""weekday""]",133348,0.0765250565354,0.0764292759724,-9.57805629885e-05,-0.000216888505893,2.53273799156e-05
+purchase,M2,december_validation,Google Trends,"[""google_merch_interest_lag1""]",133348,0.0765250565354,0.0768089079726,0.000283851437193,9.88583218978e-05,0.000468844552488
+purchase,M2,december_validation,Measurement flags,"[""all_timing_missing""]",133348,0.0765250565354,0.0765628966619,3.78401264739e-05,2.11215879417e-05,5.4558665006e-05

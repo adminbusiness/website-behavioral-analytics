@@ -1,0 +1,63 @@
+{
+  "target": "engagement",
+  "selected": "legacy_M2",
+  "criterion": "December log loss",
+  "tolerance": 0.0005,
+  "december_log_loss": {
+    "legacy_M0": 0.6817874694073434,
+    "legacy_M1": 0.6819987518347695,
+    "legacy_M2": 0.6699260220113593
+  },
+  "specifications": {
+    "legacy_M0": {
+      "algorithm": "baseline",
+      "context": [],
+      "counts": [],
+      "flags": [],
+      "transform": "raw",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "legacy_M1": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [],
+      "flags": [],
+      "transform": "raw",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "legacy_M2": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "timed_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "first_marker",
+        "all_timing_missing"
+      ],
+      "transform": "log1p",
+      "missing": "zero",
+      "enforce_nonnegative": false
+    }
+  }
+}

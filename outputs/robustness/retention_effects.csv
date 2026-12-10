@@ -1,0 +1,156 @@
+target,algorithm,model,period,parameter,value,feature,contrast,adjusted_odds_ratio,training_scale
+retention,logistic,M0,validation,C,0.01,device,mobile vs desktop,0.9536505809923977,
+retention,logistic,M0,validation,C,0.01,device,tablet vs desktop,1.018001092401324,
+retention,logistic,M0,validation,C,0.01,medium,(data deleted) vs organic,1.1020550905754007,
+retention,logistic,M0,validation,C,0.01,medium,(none) vs organic,0.9969693502059312,
+retention,logistic,M0,validation,C,0.01,medium,<Other> vs organic,0.956249190741572,
+retention,logistic,M0,validation,C,0.01,medium,cpc vs organic,1.0537844614487173,
+retention,logistic,M0,validation,C,0.01,medium,referral vs organic,1.0100634214469224,
+retention,logistic,M0,validation,C,0.01,continent,(not set) vs Americas,1.0502993235543734,
+retention,logistic,M0,validation,C,0.01,continent,Africa vs Americas,0.9779252318039058,
+retention,logistic,M0,validation,C,0.01,continent,Asia vs Americas,0.989410863280685,
+retention,logistic,M0,validation,C,0.01,continent,Europe vs Americas,0.9420017497094214,
+retention,logistic,M0,validation,C,0.01,continent,Oceania vs Americas,1.025323060713321,
+retention,logistic,M0,validation,C,0.01,weekday,0 vs 1,0.910100009134633,
+retention,logistic,M0,validation,C,0.01,weekday,2 vs 1,1.0187643177557084,
+retention,logistic,M0,validation,C,0.01,weekday,3 vs 1,1.0698187541992272,
+retention,logistic,M0,validation,C,0.01,weekday,4 vs 1,1.0538681074383736,
+retention,logistic,M0,validation,C,0.01,weekday,5 vs 1,1.0815267820981862,
+retention,logistic,M0,validation,C,0.01,weekday,6 vs 1,0.9760011939512766,
+retention,logistic,M0,validation,C,0.01,hour_block,0 vs 4,0.9000516206273772,
+retention,logistic,M0,validation,C,0.01,hour_block,1 vs 4,0.9997549206181531,
+retention,logistic,M0,validation,C,0.01,hour_block,2 vs 4,0.9937143714630727,
+retention,logistic,M0,validation,C,0.01,hour_block,3 vs 4,0.9699453911374889,
+retention,logistic,M0,validation,C,0.01,hour_block,5 vs 4,0.9727567928129567,
+retention,logistic,M0,validation,C,0.01,prior_number,true vs false,2.160172552989437,
+retention,logistic,M0,validation,C,0.01,bought,true vs false,0.8774248164794519,
+retention,logistic,M0,validation,C,0.01,views,doubling (1+x),0.9182105759384598,0.7524757717635038
+retention,logistic,M0,validation,C,0.01,products,doubling (1+x),1.04367215008019,0.7304653757017511
+retention,logistic,M0,validation,C,0.01,scrolls,doubling (1+x),1.3073291945711754,0.6735463446430353
+retention,logistic,M0,validation,C,0.01,searches,doubling (1+x),0.6851856450226973,0.21668243845752316
+retention,logistic,M0,validation,C,0.01,promos,doubling (1+x),1.517321106056174,0.47914525100937244
+retention,logistic,M0,validation,C,0.01,span_seconds,doubling (1+x),1.0289667350405542,2.097672510994253
+retention,logistic,M0,validation,C,0.1,device,mobile vs desktop,0.952267444881019,
+retention,logistic,M0,validation,C,0.1,device,tablet vs desktop,1.030194897022248,
+retention,logistic,M0,validation,C,0.1,medium,(data deleted) vs organic,1.063105484532217,
+retention,logistic,M0,validation,C,0.1,medium,(none) vs organic,0.993683243823733,
+retention,logistic,M0,validation,C,0.1,medium,<Other> vs organic,0.9565530556453636,
+retention,logistic,M0,validation,C,0.1,medium,cpc vs organic,1.065353369527929,
+retention,logistic,M0,validation,C,0.1,medium,referral vs organic,1.000053890604698,
+retention,logistic,M0,validation,C,0.1,continent,(not set) vs Americas,1.243329928848241,
+retention,logistic,M0,validation,C,0.1,continent,Africa vs Americas,0.9636299211312377,
+retention,logistic,M0,validation,C,0.1,continent,Asia vs Americas,0.9892062473383568,
+retention,logistic,M0,validation,C,0.1,continent,Europe vs Americas,0.9392215778951958,
+retention,logistic,M0,validation,C,0.1,continent,Oceania vs Americas,1.0514384239824976,
+retention,logistic,M0,validation,C,0.1,weekday,0 vs 1,0.9042963264694436,
+retention,logistic,M0,validation,C,0.1,weekday,2 vs 1,1.018442173331494,
+retention,logistic,M0,validation,C,0.1,weekday,3 vs 1,1.074197575820585,
+retention,logistic,M0,validation,C,0.1,weekday,4 vs 1,1.0579170479664577,
+retention,logistic,M0,validation,C,0.1,weekday,5 vs 1,1.0898259257629823,
+retention,logistic,M0,validation,C,0.1,weekday,6 vs 1,0.9766961836785222,
+retention,logistic,M0,validation,C,0.1,hour_block,0 vs 4,0.8931774344970159,
+retention,logistic,M0,validation,C,0.1,hour_block,1 vs 4,0.999425058836548,
+retention,logistic,M0,validation,C,0.1,hour_block,2 vs 4,0.9928219173835868,
+retention,logistic,M0,validation,C,0.1,hour_block,3 vs 4,0.9674027233569575,
+retention,logistic,M0,validation,C,0.1,hour_block,5 vs 4,0.9710516226339745,
+retention,logistic,M0,validation,C,0.1,prior_number,true vs false,2.3346224960043016,
+retention,logistic,M0,validation,C,0.1,bought,true vs false,0.7819895719641384,
+retention,logistic,M0,validation,C,0.1,views,doubling (1+x),0.9075708912175141,0.7524757717635038
+retention,logistic,M0,validation,C,0.1,products,doubling (1+x),1.0487693089513976,0.7304653757017511
+retention,logistic,M0,validation,C,0.1,scrolls,doubling (1+x),1.3197741398241327,0.6735463446430353
+retention,logistic,M0,validation,C,0.1,searches,doubling (1+x),0.6850042779277151,0.21668243845752316
+retention,logistic,M0,validation,C,0.1,promos,doubling (1+x),1.5332419567488158,0.47914525100937244
+retention,logistic,M0,validation,C,0.1,span_seconds,doubling (1+x),1.0284978194500425,2.097672510994253
+retention,logistic,M0,validation,C,1.0,device,mobile vs desktop,0.9521348365559507,
+retention,logistic,M0,validation,C,1.0,device,tablet vs desktop,1.031831749627564,
+retention,logistic,M0,validation,C,1.0,medium,(data deleted) vs organic,1.0572780285139642,
+retention,logistic,M0,validation,C,1.0,medium,(none) vs organic,0.9932806915074794,
+retention,logistic,M0,validation,C,1.0,medium,<Other> vs organic,0.9568138019137132,
+retention,logistic,M0,validation,C,1.0,medium,cpc vs organic,1.0668606188165815,
+retention,logistic,M0,validation,C,1.0,medium,referral vs organic,0.9988402805572412,
+retention,logistic,M0,validation,C,1.0,continent,(not set) vs Americas,1.3464772974050168,
+retention,logistic,M0,validation,C,1.0,continent,Africa vs Americas,0.9578039357954624,
+retention,logistic,M0,validation,C,1.0,continent,Asia vs Americas,0.9891170571745921,
+retention,logistic,M0,validation,C,1.0,continent,Europe vs Americas,0.9388155105429481,
+retention,logistic,M0,validation,C,1.0,continent,Oceania vs Americas,1.0535253926643904,
+retention,logistic,M0,validation,C,1.0,weekday,0 vs 1,0.9035992824740066,
+retention,logistic,M0,validation,C,1.0,weekday,2 vs 1,1.0183240884988871,
+retention,logistic,M0,validation,C,1.0,weekday,3 vs 1,1.0746212904688055,
+retention,logistic,M0,validation,C,1.0,weekday,4 vs 1,1.0582195669551588,
+retention,logistic,M0,validation,C,1.0,weekday,5 vs 1,1.0908016178949154,
+retention,logistic,M0,validation,C,1.0,weekday,6 vs 1,0.9767954058131832,
+retention,logistic,M0,validation,C,1.0,hour_block,0 vs 4,0.8924619264885864,
+retention,logistic,M0,validation,C,1.0,hour_block,1 vs 4,0.9993509575680705,
+retention,logistic,M0,validation,C,1.0,hour_block,2 vs 4,0.9926902193064457,
+retention,logistic,M0,validation,C,1.0,hour_block,3 vs 4,0.967112652158177,
+retention,logistic,M0,validation,C,1.0,hour_block,5 vs 4,0.970873999140784,
+retention,logistic,M0,validation,C,1.0,prior_number,true vs false,2.356102526944444,
+retention,logistic,M0,validation,C,1.0,bought,true vs false,0.7643975671357204,
+retention,logistic,M0,validation,C,1.0,views,doubling (1+x),0.9065487286407078,0.7524757717635038
+retention,logistic,M0,validation,C,1.0,products,doubling (1+x),1.0494249766480443,0.7304653757017511
+retention,logistic,M0,validation,C,1.0,scrolls,doubling (1+x),1.3215166134587037,0.6735463446430353
+retention,logistic,M0,validation,C,1.0,searches,doubling (1+x),0.6848543171151893,0.21668243845752316
+retention,logistic,M0,validation,C,1.0,promos,doubling (1+x),1.5349145783717646,0.47914525100937244
+retention,logistic,M0,validation,C,1.0,span_seconds,doubling (1+x),1.0284117509223076,2.097672510994253
+retention,logistic,M0,validation,C,10.0,device,mobile vs desktop,0.9521228487351231,
+retention,logistic,M0,validation,C,10.0,device,tablet vs desktop,1.0319621376803356,
+retention,logistic,M0,validation,C,10.0,medium,(data deleted) vs organic,1.0564205282729922,
+retention,logistic,M0,validation,C,10.0,medium,(none) vs organic,0.9932474320998709,
+retention,logistic,M0,validation,C,10.0,medium,<Other> vs organic,0.9568540523671789,
+retention,logistic,M0,validation,C,10.0,medium,cpc vs organic,1.0672911078295724,
+retention,logistic,M0,validation,C,10.0,medium,referral vs organic,0.9987171147540115,
+retention,logistic,M0,validation,C,10.0,continent,(not set) vs Americas,1.3589785153721783,
+retention,logistic,M0,validation,C,10.0,continent,Africa vs Americas,0.957360863051849,
+retention,logistic,M0,validation,C,10.0,continent,Asia vs Americas,0.9891078022375438,
+retention,logistic,M0,validation,C,10.0,continent,Europe vs Americas,0.9387378975215747,
+retention,logistic,M0,validation,C,10.0,continent,Oceania vs Americas,1.0533483170032905,
+retention,logistic,M0,validation,C,10.0,weekday,0 vs 1,0.9035656622361917,
+retention,logistic,M0,validation,C,10.0,weekday,2 vs 1,1.0183177512872978,
+retention,logistic,M0,validation,C,10.0,weekday,3 vs 1,1.0746468069525374,
+retention,logistic,M0,validation,C,10.0,weekday,4 vs 1,1.0582581295732996,
+retention,logistic,M0,validation,C,10.0,weekday,5 vs 1,1.090842284946784,
+retention,logistic,M0,validation,C,10.0,weekday,6 vs 1,0.9767381742093262,
+retention,logistic,M0,validation,C,10.0,hour_block,0 vs 4,0.8924090705139763,
+retention,logistic,M0,validation,C,10.0,hour_block,1 vs 4,0.9993537259677221,
+retention,logistic,M0,validation,C,10.0,hour_block,2 vs 4,0.9926927556683837,
+retention,logistic,M0,validation,C,10.0,hour_block,3 vs 4,0.9670874931344775,
+retention,logistic,M0,validation,C,10.0,hour_block,5 vs 4,0.9708583202067247,
+retention,logistic,M0,validation,C,10.0,prior_number,true vs false,2.358466966608094,
+retention,logistic,M0,validation,C,10.0,bought,true vs false,0.762654316998459,
+retention,logistic,M0,validation,C,10.0,views,doubling (1+x),0.9064237406358882,0.7524757717635038
+retention,logistic,M0,validation,C,10.0,products,doubling (1+x),1.0494995920204417,0.7304653757017511
+retention,logistic,M0,validation,C,10.0,scrolls,doubling (1+x),1.3217094788885522,0.6735463446430353
+retention,logistic,M0,validation,C,10.0,searches,doubling (1+x),0.6848544898755028,0.21668243845752316
+retention,logistic,M0,validation,C,10.0,promos,doubling (1+x),1.5351171665845054,0.47914525100937244
+retention,logistic,M0,validation,C,10.0,span_seconds,doubling (1+x),1.0284011406550817,2.097672510994253
+retention,logistic,M0,validation,C,100.0,device,mobile vs desktop,0.9521208275935455,
+retention,logistic,M0,validation,C,100.0,device,tablet vs desktop,1.0318394947949299,
+retention,logistic,M0,validation,C,100.0,medium,(data deleted) vs organic,1.0564971947179163,
+retention,logistic,M0,validation,C,100.0,medium,(none) vs organic,0.993223839999314,
+retention,logistic,M0,validation,C,100.0,medium,<Other> vs organic,0.9568240434880069,
+retention,logistic,M0,validation,C,100.0,medium,cpc vs organic,1.067149621467666,
+retention,logistic,M0,validation,C,100.0,medium,referral vs organic,0.998697226244052,
+retention,logistic,M0,validation,C,100.0,continent,(not set) vs Americas,1.3623713225124943,
+retention,logistic,M0,validation,C,100.0,continent,Africa vs Americas,0.9570357819305809,
+retention,logistic,M0,validation,C,100.0,continent,Asia vs Americas,0.9890795934185537,
+retention,logistic,M0,validation,C,100.0,continent,Europe vs Americas,0.9387400175368448,
+retention,logistic,M0,validation,C,100.0,continent,Oceania vs Americas,1.0538689961827246,
+retention,logistic,M0,validation,C,100.0,weekday,0 vs 1,0.9035332701940546,
+retention,logistic,M0,validation,C,100.0,weekday,2 vs 1,1.01829959887706,
+retention,logistic,M0,validation,C,100.0,weekday,3 vs 1,1.074670712691846,
+retention,logistic,M0,validation,C,100.0,weekday,4 vs 1,1.0582585611139261,
+retention,logistic,M0,validation,C,100.0,weekday,5 vs 1,1.0908705087084616,
+retention,logistic,M0,validation,C,100.0,weekday,6 vs 1,0.9767447154422433,
+retention,logistic,M0,validation,C,100.0,hour_block,0 vs 4,0.89239643985663,
+retention,logistic,M0,validation,C,100.0,hour_block,1 vs 4,0.9993489018145901,
+retention,logistic,M0,validation,C,100.0,hour_block,2 vs 4,0.9926794577869293,
+retention,logistic,M0,validation,C,100.0,hour_block,3 vs 4,0.967079217681141,
+retention,logistic,M0,validation,C,100.0,hour_block,5 vs 4,0.9708532039067755,
+retention,logistic,M0,validation,C,100.0,prior_number,true vs false,2.358554014622021,
+retention,logistic,M0,validation,C,100.0,bought,true vs false,0.7623439560614598,
+retention,logistic,M0,validation,C,100.0,views,doubling (1+x),0.9064012914370059,0.7524757717635038
+retention,logistic,M0,validation,C,100.0,products,doubling (1+x),1.049520159800047,0.7304653757017511
+retention,logistic,M0,validation,C,100.0,scrolls,doubling (1+x),1.3217517054990584,0.6735463446430353
+retention,logistic,M0,validation,C,100.0,searches,doubling (1+x),0.6848376016909327,0.21668243845752316
+retention,logistic,M0,validation,C,100.0,promos,doubling (1+x),1.5351356826509377,0.47914525100937244
+retention,logistic,M0,validation,C,100.0,span_seconds,doubling (1+x),1.0284000074617585,2.097672510994253

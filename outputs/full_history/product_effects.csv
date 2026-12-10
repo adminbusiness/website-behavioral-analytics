@@ -1,0 +1,30 @@
+target,model_id,feature,contrast,adjusted_odds_ratio,training_scale
+product,product:full_history:logistic:behavioral,device,mobile vs desktop,1.05710325298,
+product,product:full_history:logistic:behavioral,device,tablet vs desktop,1.00480491045,
+product,product:full_history:logistic:behavioral,medium,(data deleted) vs organic,1.06318300788,
+product,product:full_history:logistic:behavioral,medium,(none) vs organic,1.05469028071,
+product,product:full_history:logistic:behavioral,medium,<Other> vs organic,1.0837519939,
+product,product:full_history:logistic:behavioral,medium,cpc vs organic,1.12418269903,
+product,product:full_history:logistic:behavioral,medium,referral vs organic,1.03569716469,
+product,product:full_history:logistic:behavioral,continent,(not set) vs Americas,0.859021572366,
+product,product:full_history:logistic:behavioral,continent,Africa vs Americas,0.813255887339,
+product,product:full_history:logistic:behavioral,continent,Asia vs Americas,0.953208536814,
+product,product:full_history:logistic:behavioral,continent,Europe vs Americas,1.00345444254,
+product,product:full_history:logistic:behavioral,continent,Oceania vs Americas,0.940735587345,
+product,product:full_history:logistic:behavioral,weekday,0 vs 2,0.961208557927,
+product,product:full_history:logistic:behavioral,weekday,1 vs 2,1.03340546824,
+product,product:full_history:logistic:behavioral,weekday,3 vs 2,0.973040261433,
+product,product:full_history:logistic:behavioral,weekday,4 vs 2,0.873664394925,
+product,product:full_history:logistic:behavioral,weekday,5 vs 2,1.14771370339,
+product,product:full_history:logistic:behavioral,weekday,6 vs 2,1.07922725085,
+product,product:full_history:logistic:behavioral,hour_block,0 vs 1,0.956064051202,
+product,product:full_history:logistic:behavioral,hour_block,2 vs 1,0.935059608267,
+product,product:full_history:logistic:behavioral,hour_block,3 vs 1,0.960023007249,
+product,product:full_history:logistic:behavioral,hour_block,4 vs 1,1.00831490588,
+product,product:full_history:logistic:behavioral,hour_block,5 vs 1,0.969505194774,
+product,product:full_history:logistic:behavioral,prior_number,true vs false,3.54171039549,
+product,product:full_history:logistic:behavioral,views,doubling (1+x),0.834012176031,0.56164872858
+product,product:full_history:logistic:behavioral,scrolls,doubling (1+x),1.22539561757,0.560366194019
+product,product:full_history:logistic:behavioral,searches,doubling (1+x),0.769350248219,0.190619722296
+product,product:full_history:logistic:behavioral,promos,doubling (1+x),1.94872478363,0.43545635904
+product,product:full_history:logistic:behavioral,elapsed_seconds,doubling (1+x),0.997621953991,1.61003237605

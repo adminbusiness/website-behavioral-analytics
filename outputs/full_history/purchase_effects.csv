@@ -1,0 +1,33 @@
+target,model_id,feature,contrast,adjusted_odds_ratio,training_scale
+purchase,purchase:full_history:logistic:legacy_M2,device,mobile vs desktop,1.05697140036,
+purchase,purchase:full_history:logistic:legacy_M2,device,tablet vs desktop,1.00459591777,
+purchase,purchase:full_history:logistic:legacy_M2,medium,(data deleted) vs organic,1.07495860373,
+purchase,purchase:full_history:logistic:legacy_M2,medium,(none) vs organic,1.02465417469,
+purchase,purchase:full_history:logistic:legacy_M2,medium,<Other> vs organic,1.07990522618,
+purchase,purchase:full_history:logistic:legacy_M2,medium,cpc vs organic,1.13129265692,
+purchase,purchase:full_history:logistic:legacy_M2,medium,referral vs organic,1.03520879444,
+purchase,purchase:full_history:logistic:legacy_M2,continent,(not set) vs Americas,1.03244129133,
+purchase,purchase:full_history:logistic:legacy_M2,continent,Africa vs Americas,0.85139977858,
+purchase,purchase:full_history:logistic:legacy_M2,continent,Asia vs Americas,0.959997285198,
+purchase,purchase:full_history:logistic:legacy_M2,continent,Europe vs Americas,0.984955472739,
+purchase,purchase:full_history:logistic:legacy_M2,continent,Oceania vs Americas,0.978158752942,
+purchase,purchase:full_history:logistic:legacy_M2,weekday,0 vs 2,0.788018293222,
+purchase,purchase:full_history:logistic:legacy_M2,weekday,1 vs 2,0.995244584882,
+purchase,purchase:full_history:logistic:legacy_M2,weekday,3 vs 2,0.974618253864,
+purchase,purchase:full_history:logistic:legacy_M2,weekday,4 vs 2,0.893621498108,
+purchase,purchase:full_history:logistic:legacy_M2,weekday,5 vs 2,1.15379429043,
+purchase,purchase:full_history:logistic:legacy_M2,weekday,6 vs 2,1.00016478372,
+purchase,purchase:full_history:logistic:legacy_M2,hour_block,0 vs 2,1.02073122967,
+purchase,purchase:full_history:logistic:legacy_M2,hour_block,1 vs 2,1.07009920553,
+purchase,purchase:full_history:logistic:legacy_M2,hour_block,3 vs 2,1.01335049933,
+purchase,purchase:full_history:logistic:legacy_M2,hour_block,4 vs 2,1.09501230511,
+purchase,purchase:full_history:logistic:legacy_M2,hour_block,5 vs 2,1.04339248218,
+purchase,purchase:full_history:logistic:legacy_M2,prior_number,true vs false,3.09019115443,
+purchase,purchase:full_history:logistic:legacy_M2,first_marker,true vs false,0.614461961173,
+purchase,purchase:full_history:logistic:legacy_M2,all_timing_missing,true vs false,2.19993605547,
+purchase,purchase:full_history:logistic:legacy_M2,views,doubling (1+x),1.48280877154,0.209149384478
+purchase,purchase:full_history:logistic:legacy_M2,products,doubling (1+x),4.59300171453,0.046277916305
+purchase,purchase:full_history:logistic:legacy_M2,scrolls,doubling (1+x),2.24833682102,0.0634698146249
+purchase,purchase:full_history:logistic:legacy_M2,searches,doubling (1+x),0.000243909504716,0.0147651331768
+purchase,purchase:full_history:logistic:legacy_M2,promos,doubling (1+x),1.2709800232,0.0534304747925
+purchase,purchase:full_history:logistic:legacy_M2,timed_seconds,doubling (1+x),1.24894269892,0.123966358617

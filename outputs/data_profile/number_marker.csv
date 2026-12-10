@@ -1,0 +1,7 @@
+first_observed_session,min_session_number,has_first_visit,sessions
+True,1,False,3823
+True,1,True,257043
+True,other,False,9288
+False,1,False,15
+False,1,True,357
+False,other,False,89603

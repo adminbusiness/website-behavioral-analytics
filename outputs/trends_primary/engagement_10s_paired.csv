@@ -1,0 +1,3 @@
+target,design,split,n,cookies,loss_improvement,ci_low,ci_high
+engagement_10s,november_development,december_validation,133348,104302,-0.00252872210968,-0.00272525395636,-0.00233219026299
+engagement_10s,pre_january,january_holdout,115528,92554,0.00399716072957,0.0037419573305,0.00425236412865

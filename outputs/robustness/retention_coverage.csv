@@ -1,0 +1,5 @@
+target,period,n,eligible,common_lag_eligible
+retention,train,58885,56524,38827
+retention,validation,82856,82856,82856
+retention,refit,162195,159834,142137
+retention,out_of_time,71583,71583,71583

@@ -1,0 +1,11 @@
+target,model_id,bin,n,positives,predicted,observed
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,0,35546,7013,0.202344020688,0.197293647668
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,1,35469,12136,0.334412332126,0.342157940737
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,2,35408,12293,0.347806606429,0.347181427926
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,3,35532,12517,0.357734042897,0.352274006529
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,4,35450,12796,0.359390300885,0.36095909732
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,5,35946,12980,0.361350995361,0.361097201358
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,6,34931,12722,0.364099927315,0.364203715897
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,7,35489,12932,0.366553284815,0.364394601144
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,8,35429,17390,0.492651979682,0.490840836603
+engagement_10s,engagement_10s:full_history:logistic:legacy_M2,9,35455,19011,0.530231960935,0.536200817938

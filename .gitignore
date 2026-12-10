@@ -1,0 +1,13 @@
+data/
+*.parquet
+.venv/
+__pycache__/
+.DS_Store
+
+.ipynb_checkpoints/
+.tmp/
+.env
+*.db
+*.sqlite*
+*.log
+*.tmp

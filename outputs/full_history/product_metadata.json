@@ -1,0 +1,57 @@
+{
+  "target": "product",
+  "specification_name": "behavioral",
+  "specification": {
+    "algorithm": "logistic",
+    "context": [
+      "device",
+      "medium",
+      "continent",
+      "weekday",
+      "hour_block"
+    ],
+    "counts": [
+      "views",
+      "scrolls",
+      "searches",
+      "promos",
+      "elapsed_seconds"
+    ],
+    "flags": [
+      "prior_number"
+    ],
+    "external": [],
+    "transform": "log1p",
+    "missing": "median",
+    "enforce_nonnegative": true,
+    "target": "product"
+  },
+  "hyperparameters": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 600,
+    "tol": 1e-06
+  },
+  "full_model_id": "product:full_history:logistic:behavioral",
+  "runtime": {
+    "python": "3.11.18",
+    "numpy": "2.0.2",
+    "pandas": "2.2.2",
+    "scikit_learn": "1.4.2"
+  },
+  "full_fit_n": 75886,
+  "full_positives": 4643,
+  "full_first": "2020-11-02 00:09:01.001252",
+  "full_last": "2021-01-30 23:59:04.563329",
+  "temporal_model_id": "product:pre_january:logistic:behavioral",
+  "pre_january_fit_n": 53357,
+  "pre_january_fit_positives": 3590,
+  "pre_january_fit_first": "2020-11-02 00:09:01.001252",
+  "pre_january_fit_last": "2020-12-31 23:53:35.823528",
+  "pre_january_labels_through": "2020-12-31 23:53:40.640566",
+  "holdout_n": 22527,
+  "holdout_positives": 1053,
+  "holdout_first": "2021-01-01 00:03:07.224796",
+  "holdout_last": "2021-01-30 23:59:04.563329",
+  "note": "Retrospective full-history fit is in-sample; January predictions use only the separate pre-January model."
+}

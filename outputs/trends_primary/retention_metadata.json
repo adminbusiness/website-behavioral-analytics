@@ -1,0 +1,98 @@
+{
+  "target": "retention",
+  "primary_specification": "behavioral",
+  "specifications": {
+    "M0": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "span_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "bought"
+      ],
+      "external": [],
+      "transform": "log1p",
+      "missing": "median",
+      "enforce_nonnegative": true,
+      "target": "retention"
+    },
+    "M2": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "span_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "bought"
+      ],
+      "external": [
+        "google_merch_interest_lag1"
+      ],
+      "transform": "log1p",
+      "missing": "median",
+      "enforce_nonnegative": true,
+      "target": "retention"
+    }
+  },
+  "hyperparameters": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 600,
+    "tol": 1e-06
+  },
+  "trend_feature": "google_merch_interest_lag1",
+  "trend_range": [
+    "2020-11-01",
+    "2021-01-31"
+  ],
+  "full_eligible_n": 250514,
+  "matched_n": 248153,
+  "excluded_n": 2361,
+  "excluded_dates": {
+    "2020-11-01": 2361
+  },
+  "populations": {
+    "train": {
+      "n": 56524,
+      "positives": 11712
+    },
+    "validation": {
+      "n": 82856,
+      "positives": 12004
+    },
+    "refit": {
+      "n": 159834,
+      "positives": 27383
+    },
+    "out_of_time": {
+      "n": 71583,
+      "positives": 9097
+    }
+  },
+  "note": "Retrospective normalized Trends values do not establish point-in-time availability."
+}

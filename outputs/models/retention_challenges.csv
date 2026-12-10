@@ -1,0 +1,13 @@
+target,period,population,category,reference,model,n,cookies,loss_improvement,ci_low,ci_high
+retention,validation,all,information,baseline,context,82856,82856,0.001182725344,0.0008216854242,0.001543765264
+retention,validation,all,information,context,history,82856,82856,0.006451334104,0.005979354294,0.006923313915
+retention,validation,all,information,history,behavioral,82856,82856,0.03397104168,0.03282902769,0.03511305568
+retention,validation,all,specification,behavioral_raw,behavioral,82856,82856,0.01063347562,0.009529496311,0.01173745492
+retention,validation,all,specification,behavioral,boosting,82856,82856,0.02034069468,0.01934627124,0.02133511812
+retention,validation,all,measurement,behavioral,first_marker,82856,82856,-0.000145183927,-0.0004215372865,0.0001311694326
+retention,validation,all,measurement,behavioral,reported_timing,82856,82856,0.0004707506996,0.0002944161559,0.0006470852433
+retention,validation,all,measurement,no_medium,behavioral,82856,82856,-2.284529662e-05,-7.218297179e-05,2.649237855e-05
+retention,validation,all,selection,baseline,boosting,82856,82856,0.06194579581,0.0604423596,0.06344923202
+retention,out_of_time,all,information,history,behavioral,71583,71583,0.0314562567,0.0299935862,0.0329189272
+retention,out_of_time,all,specification,behavioral,boosting,71583,71583,0.000563262783,-0.0007521485692,0.001878674135
+retention,out_of_time,all,selection,baseline,boosting,71583,71583,0.03656152556,0.03496182086,0.03816123025

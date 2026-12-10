@@ -1,0 +1,2 @@
+user_id_nonnull,user_id_nonblank,distinct_login_ids,cookie_placeholders,streams,platforms,nonempty_user_properties,nonempty_items,empty_params
+0,0,0,0,1,1,134,512346,0

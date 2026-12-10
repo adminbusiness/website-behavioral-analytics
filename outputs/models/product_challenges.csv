@@ -1,0 +1,13 @@
+target,period,population,category,reference,model,n,cookies,loss_improvement,ci_low,ci_high
+product,validation,all,information,baseline,context,27960,22903,0.001155436729,4.543422858e-05,0.00226543923
+product,validation,all,information,context,history,27960,22903,0.01184991406,0.01012306721,0.01357676092
+product,validation,all,information,history,behavioral,27960,22903,0.004926280261,0.00369890173,0.006153658792
+product,validation,all,specification,behavioral_raw,behavioral,27960,22903,0.001232836757,0.0002021005036,0.00226357301
+product,validation,all,specification,behavioral,boosting,27960,22903,0.004948514372,0.003632569518,0.006264459227
+product,validation,all,measurement,behavioral,first_marker,27960,22903,-0.0005972210151,-0.0009008013634,-0.0002936406668
+product,validation,all,measurement,behavioral,reported_timing,27960,22903,0.0009393545053,0.0004894580578,0.001389250953
+product,validation,all,measurement,no_medium,behavioral,27960,22903,-0.0001163823902,-0.0002917752278,5.901044754e-05
+product,validation,all,selection,baseline,boosting,27960,22903,0.02288014542,0.02038698297,0.02537330788
+product,out_of_time,all,information,history,behavioral,22527,19144,0.006191644064,0.005121726196,0.007261561932
+product,out_of_time,all,specification,behavioral,boosting,22527,19144,0.004451051126,0.003233763057,0.005668339195
+product,out_of_time,all,selection,baseline,boosting,22527,19144,0.02257784498,0.02032985185,0.02482583812

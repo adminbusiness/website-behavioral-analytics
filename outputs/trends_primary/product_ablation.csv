@@ -1,0 +1,9 @@
+target,model,split,group,removed,n,full_log_loss,reduced_log_loss,delta_log_loss,ci_low,ci_high
+product,M2,december_validation,User history,"[""prior_number""]",27960,0.242431824943,0.253185882352,0.0107540574091,0.00907650788155,0.0124316069366
+product,M2,december_validation,Behavioral event counts,"[""promos"", ""scrolls"", ""searches"", ""views""]",27960,0.242431824943,0.245954008379,0.00352218343666,0.00238883656581,0.00465553030751
+product,M2,december_validation,Duration or timing,"[""elapsed_seconds""]",27960,0.242431824943,0.242427005696,-4.81924708765e-06,-0.000139604302004,0.000129965807829
+product,M2,december_validation,Device,"[""device""]",27960,0.242431824943,0.242395954554,-3.58703890683e-05,-0.000162741776197,9.10009980604e-05
+product,M2,december_validation,Geography,"[""continent""]",27960,0.242431824943,0.242367804067,-6.40208760125e-05,-0.000198327787438,7.02860354126e-05
+product,M2,december_validation,Acquisition,"[""medium""]",27960,0.242431824943,0.242326797557,-0.000105027385371,-0.000276253984806,6.61992140644e-05
+product,M2,december_validation,Temporal context,"[""hour_block"", ""weekday""]",27960,0.242431824943,0.241884897588,-0.000546927354559,-0.00108986324833,-3.99146079015e-06
+product,M2,december_validation,Google Trends,"[""google_merch_interest_lag1""]",27960,0.242431824943,0.242689236943,0.000257411999901,-0.000609745950657,0.00112456995046

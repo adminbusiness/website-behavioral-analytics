@@ -1,0 +1,9 @@
+target,period,population,category,reference,model,n,cookies,loss_improvement,ci_low,ci_high
+purchase,validation,all,information,legacy_M0,legacy_M1,133348,104302,0.0006862878767,0.0004375775833,0.0009349981702
+purchase,validation,all,information,legacy_M1,legacy_M2,133348,104302,0.003981611525,0.003552609493,0.004410613557
+purchase,validation,all,information,legacy_M0,legacy_M2,133348,104302,0.004667899402,0.00418438055,0.005151418254
+purchase,validation,all,selection,legacy_M0,legacy_M2,133348,104302,0.004667899402,0.00418438055,0.005151418254
+purchase,out_of_time,all,information,legacy_M0,legacy_M1,115528,92554,0.0007835702234,0.0005803159324,0.0009868245145
+purchase,out_of_time,all,information,legacy_M1,legacy_M2,115528,92554,0.003197134782,0.002771509489,0.003622760074
+purchase,out_of_time,all,information,legacy_M0,legacy_M2,115528,92554,0.003980705005,0.003507279171,0.004454130839
+purchase,out_of_time,all,selection,legacy_M0,legacy_M2,115528,92554,0.003980705005,0.003507279171,0.004454130839

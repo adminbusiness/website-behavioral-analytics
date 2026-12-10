@@ -1,0 +1,13 @@
+target,model,period,population,rule,coverage,n,positives,expected_positives,precision,gains
+engagement,legacy_M2,out_of_time,all,model,0.05,115528,103696,4919.635714,0.8516785047,0.04744286872
+engagement,legacy_M2,out_of_time,all,model,0.1,115528,103696,10506.8,0.9094591787,0.1013230983
+engagement,legacy_M2,out_of_time,all,model,0.2,115528,103696,21351.25106,0.9240725653,0.2059023594
+engagement,legacy_M2,out_of_time,all,model,0.5,115528,103696,54761.4918,0.948021117,0.5280964724
+engagement,legacy_M2,out_of_time,all,random,0.05,115528,103696,5184.8,0.8975832699,0.05
+engagement,legacy_M2,out_of_time,all,random,0.1,115528,103696,10369.6,0.8975832699,0.1
+engagement,legacy_M2,out_of_time,all,random,0.2,115528,103696,20739.2,0.8975832699,0.2
+engagement,legacy_M2,out_of_time,all,random,0.5,115528,103696,51848,0.8975832699,0.5
+engagement,legacy_M2,out_of_time,all,more page views,0.05,115528,103696,5513.122202,0.9544218201,0.05316619929
+engagement,legacy_M2,out_of_time,all,more page views,0.1,115528,103696,11026.2444,0.9544218201,0.1063323986
+engagement,legacy_M2,out_of_time,all,more page views,0.2,115528,103696,22052.48881,0.9544218201,0.2126647972
+engagement,legacy_M2,out_of_time,all,more page views,0.5,115528,103696,55131.22202,0.9544218201,0.5316619929

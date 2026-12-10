@@ -1,0 +1,70 @@
+field,duckdb_type,null_events,placeholder_events
+event_date,VARCHAR,0,0
+event_timestamp,BIGINT,0,
+event_name,VARCHAR,0,0
+event_params,"STRUCT(""key"" VARCHAR, ""value"" STRUCT(string_value VARCHAR, int_value BIGINT, float_value DOUBLE, double_value DOUBLE))[]",0,
+event_previous_timestamp,BIGINT,4295584,
+event_value_in_usd,DOUBLE,4290342,
+event_bundle_sequence_id,BIGINT,0,
+event_server_timestamp_offset,BIGINT,4295584,
+user_id,VARCHAR,4295584,
+user_pseudo_id,VARCHAR,0,0
+privacy_info,"STRUCT(analytics_storage BIGINT, ads_storage BIGINT, uses_transient_token VARCHAR)",0,
+privacy_info.analytics_storage,BIGINT,4295584,
+privacy_info.ads_storage,BIGINT,4295584,
+privacy_info.uses_transient_token,VARCHAR,0,0
+user_properties,"STRUCT(""key"" BIGINT, ""value"" STRUCT(string_value BIGINT, int_value BIGINT, float_value BIGINT, double_value BIGINT, set_timestamp_micros BIGINT))[]",0,
+user_first_touch_timestamp,BIGINT,86048,
+user_ltv,"STRUCT(revenue DOUBLE, currency VARCHAR)",0,
+user_ltv.revenue,DOUBLE,0,
+user_ltv.currency,VARCHAR,0,0
+device,"STRUCT(category VARCHAR, mobile_brand_name VARCHAR, mobile_model_name VARCHAR, mobile_marketing_name VARCHAR, mobile_os_hardware_model BIGINT, operating_system VARCHAR, operating_system_version VARCHAR, vendor_id BIGINT, advertising_id BIGINT, ""language"" VARCHAR, is_limited_ad_tracking VARCHAR, time_zone_offset_seconds BIGINT, web_info STRUCT(browser VARCHAR, browser_version VARCHAR))",0,
+device.category,VARCHAR,0,0
+device.mobile_brand_name,VARCHAR,0,329271
+device.mobile_model_name,VARCHAR,0,880093
+device.mobile_marketing_name,VARCHAR,0,4295584
+device.mobile_os_hardware_model,BIGINT,4295584,
+device.operating_system,VARCHAR,0,110323
+device.operating_system_version,VARCHAR,0,1591859
+device.vendor_id,BIGINT,4295584,
+device.advertising_id,BIGINT,4295584,
+device.language,VARCHAR,1829035,0
+device.is_limited_ad_tracking,VARCHAR,0,0
+device.time_zone_offset_seconds,BIGINT,4295584,
+device.web_info,"STRUCT(browser VARCHAR, browser_version VARCHAR)",0,
+device.web_info.browser,VARCHAR,0,114439
+device.web_info.browser_version,VARCHAR,0,767550
+geo,"STRUCT(continent VARCHAR, sub_continent VARCHAR, country VARCHAR, region VARCHAR, city VARCHAR, metro VARCHAR)",0,
+geo.continent,VARCHAR,0,10917
+geo.sub_continent,VARCHAR,0,10917
+geo.country,VARCHAR,0,32208
+geo.region,VARCHAR,0,403316
+geo.city,VARCHAR,0,1795444
+geo.metro,VARCHAR,0,4295584
+app_info,"STRUCT(id VARCHAR, ""version"" VARCHAR, install_store VARCHAR, firebase_app_id VARCHAR, install_source VARCHAR)",4295584,
+app_info.id,VARCHAR,4295584,
+app_info.version,VARCHAR,4295584,
+app_info.install_store,VARCHAR,4295584,
+app_info.firebase_app_id,VARCHAR,4295584,
+app_info.install_source,VARCHAR,4295584,
+traffic_source,"STRUCT(medium VARCHAR, ""name"" VARCHAR, ""source"" VARCHAR)",0,
+traffic_source.medium,VARCHAR,0,911399
+traffic_source.name,VARCHAR,0,1088424
+traffic_source.source,VARCHAR,0,1439708
+stream_id,BIGINT,0,
+platform,VARCHAR,0,0
+event_dimensions,STRUCT(hostname VARCHAR),4295584,
+event_dimensions.hostname,VARCHAR,4295584,
+ecommerce,"STRUCT(total_item_quantity BIGINT, purchase_revenue_in_usd DOUBLE, purchase_revenue DOUBLE, refund_value_in_usd DOUBLE, refund_value DOUBLE, shipping_value_in_usd DOUBLE, shipping_value DOUBLE, tax_value_in_usd DOUBLE, tax_value DOUBLE, unique_items BIGINT, transaction_id VARCHAR)",0,
+ecommerce.total_item_quantity,BIGINT,4201585,
+ecommerce.purchase_revenue_in_usd,DOUBLE,4289892,
+ecommerce.purchase_revenue,DOUBLE,4290342,
+ecommerce.refund_value_in_usd,DOUBLE,4295584,
+ecommerce.refund_value,DOUBLE,4295584,
+ecommerce.shipping_value_in_usd,DOUBLE,4295584,
+ecommerce.shipping_value,DOUBLE,4295584,
+ecommerce.tax_value_in_usd,DOUBLE,4290342,
+ecommerce.tax_value,DOUBLE,4290342,
+ecommerce.unique_items,BIGINT,3783238,
+ecommerce.transaction_id,VARCHAR,3549275,741523
+items,"STRUCT(item_id VARCHAR, item_name VARCHAR, item_brand VARCHAR, item_variant VARCHAR, item_category VARCHAR, item_category2 VARCHAR, item_category3 VARCHAR, item_category4 VARCHAR, item_category5 VARCHAR, price_in_usd DOUBLE, price DOUBLE, quantity BIGINT, item_revenue_in_usd DOUBLE, item_revenue DOUBLE, item_refund_in_usd DOUBLE, item_refund DOUBLE, coupon VARCHAR, affiliation VARCHAR, location_id VARCHAR, item_list_id VARCHAR, item_list_name VARCHAR, item_list_index VARCHAR, promotion_id VARCHAR, promotion_name VARCHAR, creative_name VARCHAR, creative_slot VARCHAR)[]",0,

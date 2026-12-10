@@ -1,0 +1,11 @@
+target,model_id,bin,n,positives,predicted,observed
+product,product:full_history:logistic:behavioral,0,7589,91,0.0186374663947,0.0119910396627
+product,product:full_history:logistic:behavioral,1,7589,89,0.0215385197798,0.0117275003294
+product,product:full_history:logistic:behavioral,2,7588,117,0.0238062820846,0.0154190827623
+product,product:full_history:logistic:behavioral,3,7589,197,0.0277462623582,0.0259586243247
+product,product:full_history:logistic:behavioral,4,7588,385,0.0384831744673,0.0507380073801
+product,product:full_history:logistic:behavioral,5,7589,457,0.0476363591248,0.0602187376466
+product,product:full_history:logistic:behavioral,6,7588,524,0.0629547031953,0.0690564048498
+product,product:full_history:logistic:behavioral,7,7589,631,0.0805102609464,0.083146659639
+product,product:full_history:logistic:behavioral,8,7588,959,0.115889422656,0.126383763838
+product,product:full_history:logistic:behavioral,9,7589,1193,0.174633042223,0.157201212281

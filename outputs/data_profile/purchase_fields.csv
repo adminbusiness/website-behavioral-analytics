@@ -1,0 +1,2 @@
+currency,purchases,null_struct_tx,placeholder_struct_tx,string_param_tx,int_param_tx,both_ids,neither_id,equal_literal_ids,equal_numeric_ids,zero_usd_missing_local,unkeyed,usd_p50_p90_p99
+USD,5692,23,883,4786,456,4786,450,1,1,450,0,"[44.0, 134.0, 361.0]"

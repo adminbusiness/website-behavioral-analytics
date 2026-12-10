@@ -1,0 +1,211 @@
+{
+  "target": "retention",
+  "selected": "boosting",
+  "criterion": "December log loss",
+  "tolerance": 0.0005,
+  "december_log_loss": {
+    "baseline": 0.4261591594372126,
+    "context": 0.4249764340929571,
+    "history": 0.4185250999886087,
+    "behavioral_raw": 0.3951875339216161,
+    "behavioral": 0.38455405830393313,
+    "boosting": 0.36421336362551093,
+    "first_marker": 0.384699242230907,
+    "reported_timing": 0.38408330760433645,
+    "no_medium": 0.384531213007314
+  },
+  "specifications": {
+    "baseline": {
+      "algorithm": "baseline",
+      "context": [],
+      "counts": [],
+      "flags": [],
+      "transform": "raw",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "context": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [],
+      "flags": [],
+      "transform": "raw",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "history": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [],
+      "flags": [
+        "prior_number"
+      ],
+      "transform": "raw",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "behavioral_raw": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "span_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "bought"
+      ],
+      "transform": "raw",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "behavioral": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "span_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "bought"
+      ],
+      "transform": "log1p",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "boosting": {
+      "algorithm": "boosting",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "span_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "bought"
+      ],
+      "transform": "raw",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "first_marker": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "span_seconds"
+      ],
+      "flags": [
+        "first_marker",
+        "bought"
+      ],
+      "transform": "log1p",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "reported_timing": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "medium",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "span_seconds",
+        "timed_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "bought",
+        "any_timing_missing"
+      ],
+      "transform": "log1p",
+      "missing": "median",
+      "enforce_nonnegative": true
+    },
+    "no_medium": {
+      "algorithm": "logistic",
+      "context": [
+        "device",
+        "continent",
+        "weekday",
+        "hour_block"
+      ],
+      "counts": [
+        "views",
+        "products",
+        "scrolls",
+        "searches",
+        "promos",
+        "span_seconds"
+      ],
+      "flags": [
+        "prior_number",
+        "bought"
+      ],
+      "transform": "log1p",
+      "missing": "median",
+      "enforce_nonnegative": true
+    }
+  }
+}

@@ -1,0 +1,3 @@
+source,distinct_usable_tx,purchase_rows_with_tx,repeated_ids,excess_tx_rows,shared_across_cookies,shared_across_sessions,conflicting_usd_amounts
+ecommerce,4451,4786,326,335,15,15,15
+event_params,4918,5242,318,324,0,0,0

@@ -1,0 +1,2 @@
+events,cookies,event_names,dates,first_date,last_date,first_utc,last_utc,invalid_event_date,missing_ts,missing_cookie,missing_sid,missing_session_number,nonpositive_sid,nonpositive_number,unkeyed_events,date_differs_from_utc,previous_ts_present,previous_ts_in_future,first_touch_in_future
+4295584,270154,17,92,2020-11-01,2021-01-31,2020-11-01 00:00:04.579566,2021-01-31 23:59:55.412363,0,0,0,0,0,0,0,0,0,0,,71

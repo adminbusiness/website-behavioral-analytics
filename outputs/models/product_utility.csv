@@ -1,0 +1,17 @@
+target,model,period,population,rule,coverage,n,positives,expected_positives,precision,gains
+product,boosting,out_of_time,all,model,0.05,22527,1053,163,0.1447152306,0.1547958215
+product,boosting,out_of_time,all,model,0.1,22527,1053,315,0.1398322014,0.2991452991
+product,boosting,out_of_time,all,model,0.2,22527,1053,547,0.1214098637,0.5194681861
+product,boosting,out_of_time,all,model,0.5,22527,1053,930,0.08256758556,0.8831908832
+product,boosting,out_of_time,all,random,0.05,22527,1053,52.65,0.04674390731,0.05
+product,boosting,out_of_time,all,random,0.1,22527,1053,105.3,0.04674390731,0.1
+product,boosting,out_of_time,all,random,0.2,22527,1053,210.6,0.04674390731,0.2
+product,boosting,out_of_time,all,random,0.5,22527,1053,526.5,0.04674390731,0.5
+product,boosting,out_of_time,all,more page views,0.05,22527,1053,92.51067416,0.08213315058,0.08785439141
+product,boosting,out_of_time,all,more page views,0.1,22527,1053,180.3606129,0.08006419538,0.1712826334
+product,boosting,out_of_time,all,more page views,0.2,22527,1053,337.6406852,0.07494133378,0.3206464247
+product,boosting,out_of_time,all,more page views,0.5,22527,1053,819.8693652,0.07278992899,0.7786033858
+product,boosting,out_of_time,all,longer to first product,0.05,22527,1053,40,0.03551294003,0.03798670465
+product,boosting,out_of_time,all,longer to first product,0.1,22527,1053,119,0.05282549829,0.1130104463
+product,boosting,out_of_time,all,longer to first product,0.2,22527,1053,269,0.05970613042,0.2554605888
+product,boosting,out_of_time,all,longer to first product,0.5,22527,1053,742,0.06587650375,0.7046533713

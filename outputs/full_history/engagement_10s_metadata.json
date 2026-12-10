@@ -1,0 +1,60 @@
+{
+  "target": "engagement_10s",
+  "specification_name": "legacy_M2",
+  "specification": {
+    "algorithm": "logistic",
+    "context": [
+      "device",
+      "medium",
+      "continent",
+      "weekday",
+      "hour_block"
+    ],
+    "counts": [
+      "views",
+      "products",
+      "scrolls",
+      "searches",
+      "promos",
+      "timed_seconds"
+    ],
+    "flags": [
+      "prior_number",
+      "first_marker",
+      "all_timing_missing"
+    ],
+    "external": [],
+    "transform": "log1p",
+    "missing": "zero",
+    "enforce_nonnegative": false,
+    "target": "engagement_10s"
+  },
+  "hyperparameters": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 600,
+    "tol": 1e-06
+  },
+  "full_model_id": "engagement_10s:full_history:logistic:legacy_M2",
+  "runtime": {
+    "python": "3.11.18",
+    "numpy": "2.0.2",
+    "pandas": "2.2.2",
+    "scikit_learn": "1.4.2"
+  },
+  "full_fit_n": 354655,
+  "full_positives": 131790,
+  "full_first": "2020-11-02 00:00:04.001463",
+  "full_last": "2021-01-30 23:59:09.924677",
+  "temporal_model_id": "engagement_10s:pre_january:logistic:legacy_M2",
+  "pre_january_fit_n": 239124,
+  "pre_january_fit_positives": 93955,
+  "pre_january_fit_first": "2020-11-02 00:00:04.001463",
+  "pre_january_fit_last": "2020-12-31 23:58:02.187220",
+  "pre_january_labels_through": "2020-12-31 23:58:15.407214",
+  "holdout_n": 115528,
+  "holdout_positives": 37832,
+  "holdout_first": "2021-01-01 00:00:08.136569",
+  "holdout_last": "2021-01-30 23:59:09.924677",
+  "note": "Retrospective full-history fit is in-sample; January predictions use only the separate pre-January model."
+}

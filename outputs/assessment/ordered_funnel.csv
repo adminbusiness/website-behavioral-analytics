@@ -1,0 +1,5 @@
+month,better_coverage,sessions,product,then_cart,then_checkout,then_purchase
+2020-11-01,False,81795,19796,489,195,84
+2020-11-01,True,23981,5613,1610,645,340
+2020-12-01,True,133351,27971,8057,2891,1543
+2021-01-01,True,115528,22531,4128,1412,795

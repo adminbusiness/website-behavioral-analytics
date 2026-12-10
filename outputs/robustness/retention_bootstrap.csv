@@ -1,0 +1,81 @@
+target,replicate,status,feature,contrast,adjusted_odds_ratio,training_scale
+retention,0,ok,prior_number,true vs false,2.3963774877739366,
+retention,0,ok,bought,true vs false,0.7248465347955717,
+retention,0,ok,views,doubling (1+x),0.9110976641369217,0.7450831765812275
+retention,0,ok,products,doubling (1+x),1.0301680562343376,0.7234645261833981
+retention,0,ok,scrolls,doubling (1+x),1.295066669425708,0.666978008411157
+retention,0,ok,searches,doubling (1+x),0.6651782393170339,0.21469780595350443
+retention,0,ok,promos,doubling (1+x),1.5955824981013402,0.47605770861739016
+retention,0,ok,span_seconds,doubling (1+x),1.033058131365212,2.100213227944534
+retention,1,ok,prior_number,true vs false,2.497045830146969,
+retention,1,ok,bought,true vs false,0.7597379061685685,
+retention,1,ok,views,doubling (1+x),0.9430179499124189,0.7465721598645226
+retention,1,ok,products,doubling (1+x),1.020516123786487,0.7270214812654056
+retention,1,ok,scrolls,doubling (1+x),1.2850338998139155,0.6694408237851309
+retention,1,ok,searches,doubling (1+x),0.6985826831343628,0.21598849962943778
+retention,1,ok,promos,doubling (1+x),1.505573711717619,0.4788917769747963
+retention,1,ok,span_seconds,doubling (1+x),1.0304442108821257,2.102097800746926
+retention,2,ok,prior_number,true vs false,2.658017303712486,
+retention,2,ok,bought,true vs false,0.7682313221330046,
+retention,2,ok,views,doubling (1+x),0.8826311949051183,0.7536316678165392
+retention,2,ok,products,doubling (1+x),1.0644452979596146,0.7316063795454153
+retention,2,ok,scrolls,doubling (1+x),1.3340861780147002,0.6728795069753241
+retention,2,ok,searches,doubling (1+x),0.7275253295726154,0.21848336788953598
+retention,2,ok,promos,doubling (1+x),1.555915168094622,0.47817044098670786
+retention,2,ok,span_seconds,doubling (1+x),1.025036274112558,2.1121376051285194
+retention,3,ok,prior_number,true vs false,2.302927177228724,
+retention,3,ok,bought,true vs false,0.7603557266780331,
+retention,3,ok,views,doubling (1+x),0.950358362047436,0.7499010431035771
+retention,3,ok,products,doubling (1+x),1.0209009522322137,0.7281662012889275
+retention,3,ok,scrolls,doubling (1+x),1.2829083022435575,0.6753976011564364
+retention,3,ok,searches,doubling (1+x),0.6629351291725634,0.21228652846024174
+retention,3,ok,promos,doubling (1+x),1.5259513576248196,0.4772971406007351
+retention,3,ok,span_seconds,doubling (1+x),1.0291963365064691,2.098516310651166
+retention,4,ok,prior_number,true vs false,2.3987899655817104,
+retention,4,ok,bought,true vs false,0.875876395755865,
+retention,4,ok,views,doubling (1+x),0.8985012852160221,0.7544113842893451
+retention,4,ok,products,doubling (1+x),1.054593245379823,0.734773791588099
+retention,4,ok,scrolls,doubling (1+x),1.3115671520482992,0.670100083847377
+retention,4,ok,searches,doubling (1+x),0.6542838647469329,0.21649276038713186
+retention,4,ok,promos,doubling (1+x),1.5598255077224634,0.48061544831197256
+retention,4,ok,span_seconds,doubling (1+x),1.0246024580940591,2.1010423723572966
+retention,5,ok,prior_number,true vs false,2.5734304769912155,
+retention,5,ok,bought,true vs false,0.7082876075081872,
+retention,5,ok,views,doubling (1+x),0.8875036866759722,0.7518847000076097
+retention,5,ok,products,doubling (1+x),1.0556754824251535,0.7283986056585582
+retention,5,ok,scrolls,doubling (1+x),1.3482508196449345,0.6738600644534892
+retention,5,ok,searches,doubling (1+x),0.6784986510940959,0.21646807840596494
+retention,5,ok,promos,doubling (1+x),1.572284651183855,0.47701399965165625
+retention,5,ok,span_seconds,doubling (1+x),1.0274788960358552,2.10121957599194
+retention,6,ok,prior_number,true vs false,2.507046982025206,
+retention,6,ok,bought,true vs false,0.7403512502487536,
+retention,6,ok,views,doubling (1+x),0.9121990882032165,0.7526115343575416
+retention,6,ok,products,doubling (1+x),1.0526631681150322,0.7301335909260404
+retention,6,ok,scrolls,doubling (1+x),1.2992341847906914,0.6715313746617378
+retention,6,ok,searches,doubling (1+x),0.6682860041984718,0.21344931829597702
+retention,6,ok,promos,doubling (1+x),1.505106770624483,0.4796718478884605
+retention,6,ok,span_seconds,doubling (1+x),1.0295791812244033,2.1032810491825744
+retention,7,ok,prior_number,true vs false,2.3567137440123314,
+retention,7,ok,bought,true vs false,0.6854722863227163,
+retention,7,ok,views,doubling (1+x),0.9056157332711593,0.7533402488651466
+retention,7,ok,products,doubling (1+x),1.0504660270025172,0.7294210855453056
+retention,7,ok,scrolls,doubling (1+x),1.3188619309247729,0.6748008459901367
+retention,7,ok,searches,doubling (1+x),0.6971043459089221,0.21774208810385862
+retention,7,ok,promos,doubling (1+x),1.5307147006205342,0.4780965193429362
+retention,7,ok,span_seconds,doubling (1+x),1.0261414688849346,2.1037744914415746
+retention,8,ok,prior_number,true vs false,2.4983975915870635,
+retention,8,ok,bought,true vs false,0.7023727095697477,
+retention,8,ok,views,doubling (1+x),0.911499784208526,0.7503250204025129
+retention,8,ok,products,doubling (1+x),1.038084301513198,0.7276948150462917
+retention,8,ok,scrolls,doubling (1+x),1.288562507858482,0.6695195853963501
+retention,8,ok,searches,doubling (1+x),0.7038417857116884,0.21465685568106516
+retention,8,ok,promos,doubling (1+x),1.5399260774793897,0.47693005483120476
+retention,8,ok,span_seconds,doubling (1+x),1.0269081868905796,2.1035361351001485
+retention,9,ok,prior_number,true vs false,2.561023159232954,
+retention,9,ok,bought,true vs false,0.727506968887692,
+retention,9,ok,views,doubling (1+x),0.932822390857104,0.7497068753642842
+retention,9,ok,products,doubling (1+x),1.0678403638322573,0.7288489134094698
+retention,9,ok,scrolls,doubling (1+x),1.2983249394414644,0.6693536429393029
+retention,9,ok,searches,doubling (1+x),0.6571241534266079,0.21598970406921977
+retention,9,ok,promos,doubling (1+x),1.4905034307357636,0.4771843018731492
+retention,9,ok,span_seconds,doubling (1+x),1.0220213533440135,2.092620591377469

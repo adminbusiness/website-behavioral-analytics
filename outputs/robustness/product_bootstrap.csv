@@ -1,0 +1,61 @@
+target,replicate,status,feature,contrast,adjusted_odds_ratio,training_scale
+product,0,ok,prior_number,true vs false,3.6627621367687104,
+product,0,ok,views,doubling (1+x),0.8735438394755805,0.6355069188734536
+product,0,ok,scrolls,doubling (1+x),1.161732299307361,0.5617692973334351
+product,0,ok,searches,doubling (1+x),0.9562014282646739,0.20370944141559408
+product,0,ok,promos,doubling (1+x),1.992036077906496,0.429474364363651
+product,0,ok,elapsed_seconds,doubling (1+x),0.952927354351622,1.5670895217535719
+product,1,ok,prior_number,true vs false,3.3021178522120054,
+product,1,ok,views,doubling (1+x),0.9283630995913112,0.6390053998738779
+product,1,ok,scrolls,doubling (1+x),1.2536349537090798,0.5640903533685224
+product,1,ok,searches,doubling (1+x),0.7833241972741615,0.20379243259324187
+product,1,ok,promos,doubling (1+x),1.9882817403165363,0.4312364892349349
+product,1,ok,elapsed_seconds,doubling (1+x),0.9505319328377425,1.5704223220453963
+product,2,ok,prior_number,true vs false,3.2901112316811387,
+product,2,ok,views,doubling (1+x),0.8641647367820504,0.6348788531796121
+product,2,ok,scrolls,doubling (1+x),1.2007878574548116,0.5585874380369871
+product,2,ok,searches,doubling (1+x),0.7200015967448562,0.20338254397495814
+product,2,ok,promos,doubling (1+x),1.9060600118213689,0.43135751649575216
+product,2,ok,elapsed_seconds,doubling (1+x),0.9706492383107327,1.5650488937422329
+product,3,ok,prior_number,true vs false,3.4101607956873736,
+product,3,ok,views,doubling (1+x),0.8260851195181311,0.6341021063214315
+product,3,ok,scrolls,doubling (1+x),1.2013244569977855,0.5613474330332616
+product,3,ok,searches,doubling (1+x),0.7988789466293768,0.2004646985515425
+product,3,ok,promos,doubling (1+x),2.0533998723226414,0.43290938909028526
+product,3,ok,elapsed_seconds,doubling (1+x),0.9623961811644116,1.5650832848461547
+product,4,ok,prior_number,true vs false,3.3818996825423877,
+product,4,ok,views,doubling (1+x),0.8692318001856498,0.6279000192468961
+product,4,ok,scrolls,doubling (1+x),1.1092243143100455,0.5631248925192214
+product,4,ok,searches,doubling (1+x),0.7737302624869262,0.20338480101277734
+product,4,ok,promos,doubling (1+x),2.013336395500339,0.4319872132617895
+product,4,ok,elapsed_seconds,doubling (1+x),0.9930298958820547,1.5674526198031322
+product,5,ok,prior_number,true vs false,3.266584022986815,
+product,5,ok,views,doubling (1+x),0.973296172943938,0.6394910628618583
+product,5,ok,scrolls,doubling (1+x),1.1563866115966694,0.5591397566175852
+product,5,ok,searches,doubling (1+x),0.6649107272075385,0.203519370368963
+product,5,ok,promos,doubling (1+x),1.931609743391781,0.430505601917014
+product,5,ok,elapsed_seconds,doubling (1+x),0.9478253764600676,1.574930738126211
+product,6,ok,prior_number,true vs false,3.297573534402014,
+product,6,ok,views,doubling (1+x),0.8557001953334115,0.6321567276043046
+product,6,ok,scrolls,doubling (1+x),1.155966093331239,0.5615104346337014
+product,6,ok,searches,doubling (1+x),0.8951458010031651,0.2045930520623072
+product,6,ok,promos,doubling (1+x),2.0557429234242517,0.4329483779518478
+product,6,ok,elapsed_seconds,doubling (1+x),0.9796381089431584,1.5696062517752065
+product,7,ok,prior_number,true vs false,3.894242041169443,
+product,7,ok,views,doubling (1+x),0.8784804702248857,0.6426718786637968
+product,7,ok,scrolls,doubling (1+x),1.151770229262846,0.557230595610477
+product,7,ok,searches,doubling (1+x),0.7892415817593382,0.20566723080844815
+product,7,ok,promos,doubling (1+x),1.8325879210138318,0.42878299472378034
+product,7,ok,elapsed_seconds,doubling (1+x),0.9951451178062855,1.5709633084600791
+product,8,ok,prior_number,true vs false,3.135840276759351,
+product,8,ok,views,doubling (1+x),0.8853522630740757,0.6376219016302129
+product,8,ok,scrolls,doubling (1+x),1.151151428841941,0.5631529852355811
+product,8,ok,searches,doubling (1+x),0.7670361374356803,0.20612465923780088
+product,8,ok,promos,doubling (1+x),2.007559869923284,0.4326909959673648
+product,8,ok,elapsed_seconds,doubling (1+x),0.9808305902070212,1.5695400988870507
+product,9,ok,prior_number,true vs false,3.4729537792830985,
+product,9,ok,views,doubling (1+x),0.8203084257463679,0.6431619088035001
+product,9,ok,scrolls,doubling (1+x),1.2203638110662,0.560235418798084
+product,9,ok,searches,doubling (1+x),0.7552714174088937,0.20784965980547482
+product,9,ok,promos,doubling (1+x),2.029489314988993,0.4296793163605051
+product,9,ok,elapsed_seconds,doubling (1+x),0.9814771227668365,1.5675519244339962

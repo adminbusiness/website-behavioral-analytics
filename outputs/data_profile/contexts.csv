@@ -1,0 +1,11 @@
+field,category,events
+device.category,desktop,2498330
+device.category,mobile,1704069
+device.category,tablet,93185
+platform,WEB,4295584
+traffic_source.medium,organic,1439399
+traffic_source.medium,(none),989684
+traffic_source.medium,referral,778087
+traffic_source.medium,<Other>,597482
+traffic_source.medium,(data deleted),313917
+traffic_source.medium,cpc,177015

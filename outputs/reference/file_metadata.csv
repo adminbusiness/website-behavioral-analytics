@@ -1,0 +1,2 @@
+created_by,num_rows,num_row_groups,format_version,file_size_bytes,footer_size
+parquet-cpp-arrow version 26.0.0,4295584,33627,2,1311303516,360663359

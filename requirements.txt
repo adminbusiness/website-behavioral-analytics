@@ -1,0 +1,13 @@
+duckdb==1.4.4
+joblib==1.5.3
+numpy==2.0.2
+pandas==2.2.2
+pyarrow==17.0.0
+python-dateutil==3.0.0
+pytz==2026.6
+scipy==1.13.1
+scikit-learn==1.4.2
+six==1.17.0
+tzdata==2026.6
+xgboost==2.1.4
+threadpoolctl==3.7.0
