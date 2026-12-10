@@ -110,9 +110,16 @@ def reconcile(out):
     assert grains.null_properties + grains.empty_properties + arrays.nonempty_user_properties == events
     dictionary=pd.read_csv(out/"data_dictionary.csv")
     assert dictionary.variable.is_unique
+    check_evidence_references(out)
+
+
+def check_evidence_references(out):
+    """Validate every path, including semicolon-separated evidence lists."""
     for p in out.glob("*.csv"):
-        df=pd.read_csv(p)
-        for col in ("evidence","empirical_support","available_evidence","distribution","sensitivity"):
+        df = pd.read_csv(p)
+        for col in ("evidence", "empirical_support", "available_evidence", "distribution", "sensitivity"):
             if col in df:
-                for ref in df[col].dropna().unique():
-                    assert Path(ref).is_file(),(p,ref)
+                for cell in df[col].dropna().unique():
+                    for ref in cell.split(";"):
+                        ref = ref.strip()
+                        assert Path(ref).is_file(), (p, ref)
