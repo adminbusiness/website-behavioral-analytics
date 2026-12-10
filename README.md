@@ -4,6 +4,13 @@ This case investigates website behavior, engagement, purchases, and seven-day re
 
 Download the [standalone dashboard](outputs/report.html) and open it in a web browser to explore the results without installing Python. On GitHub, use the file's Download raw file option. The source GA4 export is not included in Git.
 
+## Supplementary documentation
+
+[Statistical methodology (PDF)](docs/methodology.pdf)
+
+Detailed mathematical formulations, analytical design,
+model validation, robustness analysis, and discussion.
+
 ## Data and measurement
 
 The supplied nested export contains **4,295,584 events**, from which the workflow reconstructs **360,129 sessions** and **270,154 observed cookies**. A cookie is not a verified person. Timestamp ties limit ordering within a timestamp. Engagement timing is incomplete and inconsistent; the primary ten-second outcome therefore uses a later page view more than ten seconds after entry, not GA4's standard engaged-session flag. Early November cart tracking is unreliable. Ordered-funnel analysis excludes November 1–24 from the comparable periods; November 25–30 is a six-day, higher-coverage subset. The principal comparison is December versus January. Transaction IDs and purchase amounts do not support settled-order or revenue claims. The return cohort requires complete seven-day follow-up. Acquisition fields indicate first acquisition, not every marketing exposure. None of these observational associations identifies a causal effect.
