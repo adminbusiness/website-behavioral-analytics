@@ -1,7 +1,0 @@
-target,evaluation,reference,training_cookies,evaluation_cookies,shared_cookies,seen_rows,unseen_rows,unseen_positives
-retention,validation,train,58885,82856,0,0,82856,12004
-engagement,validation,train,77360,104302,4621,9483,123865,50622
-purchase,validation,train,77360,104302,4621,9483,123865,1612
-retention,holdout,refit,162195,71583,0,0,71583,9097
-engagement,holdout,refit,177052,92554,3695,6821,108707,97934
-purchase,holdout,refit,177052,92554,3695,6821,108707,842

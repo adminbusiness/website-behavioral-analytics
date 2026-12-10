@@ -1,7 +1,8 @@
 """Build local landmark tables and aggregate funnel evidence with DuckDB."""
 from pathlib import Path
 import argparse
-from profile_ga4 import SOURCE, compare_fingerprint, save_query, scratch_database, verify_digest, write_csv
+import csv
+from profile_ga4 import REFERENCE, SOURCE, compare_fingerprint, save_query, scratch_database, verify_digest, write_csv
 
 LOCAL = Path("data/analytical")
 OUT = Path("outputs/assessment")
@@ -207,9 +208,10 @@ def verify_source(db, source, out, digest):
     ]
     for name, query, params in checks:
         compare_fingerprint(db, query, params, name)
+    with (REFERENCE / "source_verification.csv").open(newline="") as file:
+        snapshot = next(csv.DictReader(file))["reference_commit"]
     write_csv(out, "source_verification", ["sha256", "reference_commit", "matching_checks"], [
-        (digest, "e0f5220765b9b5e1343e91f6279e0a41d79ef0cd",
-         "physical metadata; logical schema; exact daily event counts")])
+        (digest, snapshot, "physical metadata; logical schema; exact daily event counts")])
 
 
 def reconcile(db, out, targets):
